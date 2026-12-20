@@ -1,0 +1,8 @@
+{
+  "title": "Night Flight — Coin Collector",
+  "description": "Navigate a plane through obstacles while collecting coins. Avoid collisions and keep flying through a starry night sky.",
+  "controls": "Automatic flap every 0.5s, gravity pulls plane down",
+  "engine": "Canvas simulation (node:fs SVG output)",
+  "resolution": "800x600",
+  "language": "TypeScript (Node.js 22+)"
+}
